@@ -1,0 +1,19 @@
+* {
+  box-sizing: border-box;
+}
+.container {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+}
+@mixin button-styles($color, $padding) {
+  background-color: $color;
+  padding: $padding;
+  border: none;
+  border-radius: 5px;
+  color: white;
+}
+.primary {
+  @include button-styles(blue, 10px 20px);
+}
